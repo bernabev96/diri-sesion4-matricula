@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Mínimo necesario para FluentUI DetailsList */
+.enrolList .ms-DetailsList,
+.enrolList .ms-DetailsHeader,
+.enrolList .ms-DetailsRow,
+.enrolList .ms-DetailsRow-fields,
+.enrolList .ms-DetailsHeader-cell,
+.enrolList .ms-DetailsRow-cell {
+  background: transparent !important;
+  color: inherit !important;
+}
+
+.enrolList .ms-DetailsHeader {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.enrolList .ms-DetailsRow {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.enrolList .ms-DetailsRow:hover {
+  background: rgba(255, 255, 255, 0.06) !important;
+}
+
+.enrolList .ms-DetailsList {
+  min-width: 680px;
+}
